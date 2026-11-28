@@ -6,7 +6,8 @@ on:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
+    # Python 3.9 is unavailable on the current ubuntu-latest (26.04) image.
     strategy:
       matrix:
         python-version: ["3.9", "3.11", "3.12"]
